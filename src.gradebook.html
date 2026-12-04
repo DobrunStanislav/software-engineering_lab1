@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Python: module src.gradebook</title>
+</head><body>
+
+<table class="heading">
+<tr class="heading-text decor">
+<td class="title">&nbsp;<br><strong class="title"><a href="src.html" class="white">src</a>.gradebook</strong></td>
+<td class="extra"><a href=".">index</a><br><a href="file:/working_dir/c_41872d1c167167e0/artifacts/file_generation/ttl%3D63d/intermediate/gradebook_project/src/gradebook.py">/working_dir/c_41872d1c167167e0/artifacts/file_generation/ttl=63d/intermediate/gradebook_project/src/gradebook.py</a></td></tr></table>
+    <p><span class="code">Модуль&nbsp;для&nbsp;обліку&nbsp;та&nbsp;базового&nbsp;аналізу&nbsp;оцінок&nbsp;студентів.</span></p>
+<p>
+<table class="section">
+<tr class="decor functions-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Functions</strong></td></tr>
+    
+<tr><td class="decor functions-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><dl><dt><a name="-add_grade"><strong>add_grade</strong></a>(gradebook: Dict[str, List[float]], student: str, grade: float) -&gt; None</dt><dd><span class="code">Додає&nbsp;оцінку&nbsp;студенту&nbsp;до&nbsp;журналу.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;gradebook:&nbsp;Словник&nbsp;формату&nbsp;``{ім'я_студента:&nbsp;[оцінки]}``.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;student:&nbsp;Ім'я&nbsp;або&nbsp;прізвище&nbsp;студента&nbsp;(непорожній&nbsp;рядок).<br>
+&nbsp;&nbsp;&nbsp;&nbsp;grade:&nbsp;Оцінка&nbsp;в&nbsp;діапазоні&nbsp;від&nbsp;0&nbsp;до&nbsp;100&nbsp;включно.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Якщо&nbsp;ім'я&nbsp;порожнє&nbsp;або&nbsp;оцінка&nbsp;поза&nbsp;межами&nbsp;[0,&nbsp;100].</span></dd></dl>
+ <dl><dt><a name="-calculate_average"><strong>calculate_average</strong></a>(grades: List[float]) -&gt; float</dt><dd><span class="code">Обчислює&nbsp;середнє&nbsp;арифметичне&nbsp;значення&nbsp;списку&nbsp;оцінок.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;grades:&nbsp;Список&nbsp;числових&nbsp;оцінок.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Середнє&nbsp;значення,&nbsp;округлене&nbsp;до&nbsp;2&nbsp;знаків&nbsp;після&nbsp;коми.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Якщо&nbsp;список&nbsp;оцінок&nbsp;порожній.</span></dd></dl>
+ <dl><dt><a name="-calculate_median"><strong>calculate_median</strong></a>(grades: List[float]) -&gt; float</dt><dd><span class="code">Обчислює&nbsp;медіану&nbsp;списку&nbsp;оцінок.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;grades:&nbsp;Список&nbsp;числових&nbsp;оцінок.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Медіанне&nbsp;значення,&nbsp;округлене&nbsp;до&nbsp;2&nbsp;знаків&nbsp;після&nbsp;коми.<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Якщо&nbsp;список&nbsp;оцінок&nbsp;порожній.</span></dd></dl>
+ <dl><dt><a name="-generate_summary"><strong>generate_summary</strong></a>(gradebook: Dict[str, List[float]]) -&gt; Dict[str, dict]</dt><dd><span class="code">Формує&nbsp;зведену&nbsp;статистику&nbsp;по&nbsp;кожному&nbsp;студенту&nbsp;в&nbsp;журналі.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;gradebook:&nbsp;Словник&nbsp;журналу&nbsp;оцінок.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Словник&nbsp;зі&nbsp;статистикою:&nbsp;кількість&nbsp;оцінок,&nbsp;середній&nbsp;бал,&nbsp;медіана&nbsp;та&nbsp;оцінка&nbsp;ECTS.</span></dd></dl>
+ <dl><dt><a name="-get_letter_grade"><strong>get_letter_grade</strong></a>(score: float) -&gt; str</dt><dd><span class="code">Перетворює&nbsp;числову&nbsp;оцінку&nbsp;(0-100)&nbsp;у&nbsp;літерну&nbsp;шкалу&nbsp;ECTS.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;score:&nbsp;Числова&nbsp;оцінка&nbsp;від&nbsp;0&nbsp;до&nbsp;100.<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Літерна&nbsp;оцінка&nbsp;('A',&nbsp;'B',&nbsp;'C',&nbsp;'D',&nbsp;'E',&nbsp;'F').<br>
+&nbsp;<br>
+Raises:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;ValueError:&nbsp;Якщо&nbsp;оцінка&nbsp;поза&nbsp;межами&nbsp;[0,&nbsp;100].</span></dd></dl>
+ <dl><dt><a name="-get_top_students"><strong>get_top_students</strong></a>(gradebook: Dict[str, List[float]], threshold: float = 90.0) -&gt; List[str]</dt><dd><span class="code">Повертає&nbsp;відсортований&nbsp;список&nbsp;студентів&nbsp;із&nbsp;середнім&nbsp;балом&nbsp;не&nbsp;нижче&nbsp;порогу.<br>
+&nbsp;<br>
+Args:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;gradebook:&nbsp;Словник&nbsp;журналу&nbsp;оцінок.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;threshold:&nbsp;Мінімальний&nbsp;середній&nbsp;бал&nbsp;для&nbsp;потрапляння&nbsp;до&nbsp;списку&nbsp;(за&nbsp;замовчуванням&nbsp;90.0).<br>
+&nbsp;<br>
+Returns:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;Відсортований&nbsp;за&nbsp;алфавітом&nbsp;список&nbsp;імен&nbsp;студентів.</span></dd></dl>
+</td></tr></table><p>
+<table class="section">
+<tr class="decor data-decor heading-text">
+<td class="section-title" colspan=3>&nbsp;<br><strong class="bigsection">Data</strong></td></tr>
+    
+<tr><td class="decor data-decor"><span class="code">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span></td><td>&nbsp;</td>
+<td class="singlecolumn"><strong>Dict</strong> = typing.Dict<br>
+<strong>List</strong> = typing.List</td></tr></table>
+</body></html>

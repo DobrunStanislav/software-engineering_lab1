@@ -1,0 +1,9 @@
+0000000000000000000000000000000000000000 95aef2dc21b58819e589511cdd2e796eea6c5a5e Student Developer <student@example.edu.ua> 1796419040 +0000	commit (initial): chore: initialize repository with README and .gitignore
+95aef2dc21b58819e589511cdd2e796eea6c5a5e 227fff98f1a4c1bef10bbd45c27f21e44c0d94ca Student Developer <student@example.edu.ua> 1796419040 +0000	commit: feat: add core gradebook functions (add, average, ECTS)
+227fff98f1a4c1bef10bbd45c27f21e44c0d94ca 227fff98f1a4c1bef10bbd45c27f21e44c0d94ca Student Developer <student@example.edu.ua> 1796419040 +0000	checkout: moving from main to feature/statistics-and-tests
+227fff98f1a4c1bef10bbd45c27f21e44c0d94ca f78b6295f113194d78327ce7f1705ea3e9ed1a9d Student Developer <student@example.edu.ua> 1796419040 +0000	commit: feat: add median, top students filter, and summary generator
+f78b6295f113194d78327ce7f1705ea3e9ed1a9d 0fc443ad2bd25ef86ba833f739c8e38515605413 Student Developer <student@example.edu.ua> 1796419040 +0000	commit: test: add unit tests for gradebook module
+0fc443ad2bd25ef86ba833f739c8e38515605413 227fff98f1a4c1bef10bbd45c27f21e44c0d94ca Student Developer <student@example.edu.ua> 1796419040 +0000	checkout: moving from feature/statistics-and-tests to main
+227fff98f1a4c1bef10bbd45c27f21e44c0d94ca e5d61089fd82f8f79004c577fe4009afea3cb823 Student Developer <student@example.edu.ua> 1796419040 +0000	commit: docs: add test and documentation commands to README
+e5d61089fd82f8f79004c577fe4009afea3cb823 d07bfdf19398381a5076cdfa31cb9f77514c6b06 Student Developer <student@example.edu.ua> 1796419040 +0000	merge feature/statistics-and-tests: Merge made by the 'ort' strategy.
+d07bfdf19398381a5076cdfa31cb9f77514c6b06 c9d873f5d8a0c0378c9d3767bea28921dce99943 Student Developer <student@example.edu.ua> 1796419040 +0000	commit: docs: generate HTML documentation via pydoc
